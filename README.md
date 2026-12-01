@@ -4,7 +4,7 @@ Una aplicación web interactiva y autoguardable para diseñar, planificar y docu
 
 ## 🎯 ¿Qué hace?
 
-Esta herramienta te guía a través de las **6 fases metodológicas** de un estudio basado en encuestas:
+Esta herramienta te guía a través de las **5 fases metodológicas (6 secciones)** de un estudio basado en encuestas:
 
 1. **Fase I — Planteamiento** (Problema y objetivos + Población objetivo)
 2. **Fase II — Diseño muestral** (Tipo de muestreo, tamaño de muestra)
@@ -28,7 +28,7 @@ Esta herramienta te guía a través de las **6 fases metodológicas** de un estu
 
 ## 🚀 Cómo usar
 
-1. **Descarga** el archivo `plantilla_investigacion.html`
+1. **Descarga** el archivo [`index.html`](index.html) (botón *Download raw file*)
 2. **Abre en tu navegador** (doble clic en Windows/Mac, o clic derecho → Abrir con → Chrome/Firefox)
 3. **Ingresa el nombre de tu proyecto** en el campo "Proyecto actual"
 4. **Presiona "Comenzar"** para ir a la primera sección
@@ -74,7 +74,7 @@ Esta herramienta te guía a través de las **6 fases metodológicas** de un estu
 
 ## 📦 Contenido descargado
 
-**Archivo único:** `plantilla_investigacion.html`
+**Archivo único:** `index.html`
 
 - Contiene toda la aplicación: interfaz, lógica, estilos y librería de exportación Word
 - No requiere instalación ni dependencias externas
@@ -109,7 +109,7 @@ Tu trabajo se guarda automáticamente cada vez que escribes o cambias un valor. 
 El botón "⬇ Exportar a Word" genera un documento profesional que incluye:
 
 - Portada con nombre del proyecto y fecha
-- 6 capítulos (uno por fase metodológica)
+- 6 capítulos (uno por sección)
 - Encabezados con el nombre del proyecto
 - Pie de página con numeración
 - Formato coherente (títulos azules, viñetas, espaciado profesional)
