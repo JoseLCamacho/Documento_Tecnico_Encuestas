@@ -2,6 +2,10 @@
 
 Una aplicación web interactiva y autoguardable para diseñar, planificar y documentar investigaciones mediante encuestas. Permite estructurar tu proyecto de investigación desde la formulación del problema hasta la presentación de resultados, con generación automática de documentos Word.
 
+### 👉 [Abrir la aplicación](https://joselcamacho.github.io/Documento_Tecnico_Encuestas/)
+
+Funciona directo en el navegador, sin instalar ni descargar nada. Tu avance se guarda en tu propio navegador.
+
 ## 🎯 ¿Qué hace?
 
 Esta herramienta te guía a través de las **5 fases metodológicas (6 secciones)** de un estudio basado en encuestas:
